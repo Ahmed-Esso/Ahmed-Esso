@@ -1,146 +1,136 @@
-# 👋 Hi there, I'm Ahmed Essam!
-
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Data+Scientist+%26+BI+Developer;Python+%7C+SQL+%7C+Power+BI+Expert;Transforming+Data+into+Insights;Building+Beautiful+Dashboards" alt="Typing SVG" />
-</div>
-
-<div align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100" alt="Data Analysis GIF"/>
-</div>
-
----
-
-## 💫 About Me:
-
-**Data Scientist & Business Intelligence Developer** passionate about transforming complex data into clear, actionable insights. I specialize in creating comprehensive analytics solutions that drive strategic business decisions.
-
-### 🔭 **I'm currently working on:**
-- Enhancing my data analysis skills through **real-world business projects**
-- Developing a professional portfolio showcasing **Python, SQL, and Power BI expertise**
-- Building **end-to-end analytics solutions** from data extraction to visualization
-- Creating **impactful dashboards** that tell compelling data stories
-- Building **AI agents and automation workflows** using n8n
-
-### 👯 **I'm looking to collaborate on:**
-- **Open-source data analysis projects** that create community value
-- **Freelance business intelligence opportunities** focusing on actionable insights
-- **Dashboard development projects** that require both technical and design skills
-- **Cross-functional analytics initiatives** bridging business and technology
-- **AI automation projects** and intelligent workflow solutions
-
-### 🤝 **I'm looking for help with:**
-- **Advanced data visualization techniques** and modern design principles
-- **Data storytelling best practices** for executive-level presentations
-- **Advanced machine learning model optimization** and deployment strategies
-- **Industry networking** with experienced data professionals
-
-### 🌱 **I'm currently learning:**
-- **Advanced SQL techniques** including window functions and query optimization
-- **Advanced machine learning techniques** and deep learning with Python
-- **Cloud data platforms** (AWS, Azure) for scalable analytics solutions
-- **Statistical modeling** and **A/B testing methodologies**
-- **SPSS** for advanced statistical analysis
-- **Tableau** for enhanced data visualization capabilities
-
-### 💬 **Ask me about:**
-- **Data cleaning and preprocessing** - turning messy data into analysis-ready datasets
-- **Creating interactive dashboards** using modern BI tools and best practices
-- **Python automation** for data workflows and repetitive analytical tasks
-- **SQL optimization** for faster query performance and better database design
-- **Business intelligence strategy** and translating business needs into technical solutions
-- **Machine learning implementation** and model building
-- **n8n automation workflows** and AI agent development
-
-### ⚡ **Fun fact:**
-I don't like coffee! ☕❌ I prefer staying energized through the excitement of discovering new insights in data and building innovative automation solutions.
-
----
-
-## 🌐 **Connect With Me:**
-
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/-ahmed-essam-/)
-[![X](https://img.shields.io/badge/X-black.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/Ahmed__Esso)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ahmed-Esso)
+<!-- Stunning Animated Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD700,50:FFA500,100:FF6B00&height=200&section=header&text=Ahmed%20Essam&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Engineer%20%7C%20Pipeline%20Architect%20%7C%20BI%20Developer&descSize=18&descAlignY=55"/>
+
+<!-- Animated Typing -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FFD700&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=%E2%9A%A1+Transforming+Raw+Data+Into+Business+Value;%F0%9F%94%A7+Building+Scalable+ETL+Pipelines;%F0%9F%8C%8D+Based+in+Cairo%2C+Egypt" alt="Typing SVG" />
+</a>
+
+<br>
+
+<!-- Social Badges -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/-ahmed-essam-)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmed.essam1406@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FFD700?style=for-the-badge&logo=googlechrome&logoColor=black)](https://ahmed-essam.framer.website/)
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=Ahmed-Esso&style=for-the-badge&color=FFD700" alt="Profile Views"/>
 
 </div>
 
 ---
 
-## 💻 **Tech Stack:**
+<img align="right" width="400" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
-### 🐍 **Programming & Analysis**
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+## 👨‍💻 About Me
 
-### 🗄️ **Databases & SQL**
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
+```python
+class AhmedEssam:
+    def __init__(self):
+        self.role = "Data Engineer"
+        self.location = "Cairo, Egypt 🇪🇬"
+        self.languages = ["Python", "SQL", "DAX"]
+        
+    def say_hi(self):
+        print("Thanks for visiting my profile!")
+        print("Let's build something amazing together!")
 
-### 📊 **Business Intelligence & Visualization**
-![Power BI](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+me = AhmedEssam()
+me.say_hi()
+```
 
-### 🤖 **Automation & AI**
-![n8n](https://img.shields.io/badge/n8n-FF6D5A?style=for-the-badge&logo=n8n&logoColor=white)
-
-### 🌐 **Web Technologies**
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+<br clear="both">
 
 ---
 
-## 📊 **GitHub Stats:**
+## 🏆 Featured Project: WillItRain-Youthify
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ahmed-Esso&theme=merko&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats" />
+
+<a href="https://github.com/Ahmed-Esso/WillItRain-Youthify">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ahmed-Esso&repo=WillItRain-Youthify&theme=dark&bg_color=0d1117&title_color=FFD700&icon_color=FFA500&text_color=ffffff&border_color=FFD700" />
+</a>
+
 </div>
 
-<div align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=Ahmed-Esso&theme=merko&hide_border=false" alt="GitHub Streak" />
-</div>
+| Feature | Description |
+|:---:|:---|
+| 🤖 **ML Prediction** | Weather forecasting using machine learning |
+| 🔄 **Automated Pipeline** | End-to-end ETL with Apache Airflow |
+| ☁️ **Cloud Deployment** | Deployed on AWS infrastructure |
+| 📊 **Interactive Dashboard** | Real-time visualization with Streamlit |
+
+---
+
+## 🛠️ Tech Stack
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmed-Esso&theme=merko&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
-</div>
 
-## 🏆 **GitHub Trophies**
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Ahmed-Esso&theme=merko&no-frame=false&no-bg=true&margin-w=4" alt="GitHub Trophies" />
+### 🐍 Programming & Query Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+### 🗄️ Databases
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+### 📊 Data & Analytics
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
+### ☁️ Cloud & DevOps
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
 </div>
 
 ---
 
-## 🎯 **What Sets Me Apart:**
-
-- 🔍 **Detail-Oriented Analysis:** I believe in thorough data exploration before jumping to conclusions
-- 🤖 **Automation Expert:** Leveraging n8n and AI agents to streamline workflows and enhance productivity
-- 📈 **Business Impact Focus:** Every analysis should drive actionable business decisions
-- 🤝 **Collaborative Spirit:** Love working with cross-functional teams to solve complex problems
-- 📚 **Continuous Learning:** Always exploring new tools, techniques, and industry best practices
-
----
+## 📊 GitHub Stats
 
 <div align="center">
 
-### ✍️ **Random Dev Quote**
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ahmed-Esso&show_icons=true&theme=dark&bg_color=0d1117&title_color=FFD700&icon_color=FFA500&text_color=ffffff&hide_border=true"/>
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Ahmed-Esso&theme=dark&background=0d1117&ring=FFD700&fire=FFA500&currStreakLabel=FFD700&hide_border=true"/>
 
-### 🔝 **Top Contributed Repo**
-![](https://github-contributor-stats.vercel.app/api?username=Ahmed-Esso&limit=5&theme=merko&combine_all_yearly_contributions=true)
+<img width="60%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ahmed-Esso&custom_title=Contribution%20Graph&bg_color=0d1117&color=FFD700&line=FFA500&point=ffffff&area_color=FFD700&area=true&hide_border=true"/>
 
 </div>
 
 ---
 
-<div align="center">
-  <i>⭐️ From Ahmed Essam | Turning data into actionable insights, one project at a time</i>
-</div>
+## 🚀 Current Focus
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- 🔧 Building production-grade **ETL pipelines**
+- 🏢 Designing **data warehouse** architectures
+- 🐳 **Containerizing** data applications with Docker
+- ☁️ Implementing **cloud solutions** on AWS
+- 📚 Learning **Apache Spark** & **Kubernetes**
+
+---
+
+<div align="center">
+
+### 💬 Connect With Me
+
+*"Data is the new oil, but like oil, it's valuable only when refined."*
+
+**📧 Open to collaborations and opportunities!**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD700,50:FFA500,100:FF6B00&height=120&section=footer"/>
+
+</div>
