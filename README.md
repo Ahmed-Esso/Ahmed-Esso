@@ -25,7 +25,7 @@
 
 <img align="right" width="400" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
-## <img src="https://user-images.githubusercontent.com/74038190/216120974-24a76b31-7f39-41f1-a38f-b3c1377cc612.png" width="30"> About Me
+## <img src="https://user-images.githubusercontent.com/74038190/216120974-24a76b31-7f39-41f1-a38f-b3c1377cc612.png" width="30" height="30" align="center"> About Me
 
 ```python
 class AhmedEssam:
@@ -46,7 +46,7 @@ me.say_hi()
 
 ---
 
-## <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="30"> Featured Project: WillItRain-Youthify
+## <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="30" height="30" align="center"> Featured Project: WillItRain-Youthify
 
 <div align="center">
 
@@ -65,7 +65,7 @@ me.say_hi()
 
 ---
 
-## <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="30"> Tech Stack
+## <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="40" height="30" align="center"> Tech Stack
 
 <div align="center">
 
@@ -103,7 +103,7 @@ me.say_hi()
 
 ---
 
-## <img src="https://user-images.githubusercontent.com/74038190/216121986-1a506a75-2381-41c2-baff-eeab94bcec74.png" width="30"> GitHub Stats
+## <img src="https://user-images.githubusercontent.com/74038190/216121986-1a506a75-2381-41c2-baff-eeab94bcec74.png" width="30" height="30" align="center"> GitHub Stats
 
 <div align="center">
 
@@ -116,7 +116,7 @@ me.say_hi()
 
 ---
 
-## <img src="https://user-images.githubusercontent.com/74038190/216122065-2f028bae-25d6-4a3c-bc9f-175394ed5011.png" width="30"> Current Focus
+## <img src="https://user-images.githubusercontent.com/74038190/216122065-2f028bae-25d6-4a3c-bc9f-175394ed5011.png" width="30" height="30" align="center"> Current Focus
 
 - 🔧 Building production-grade **ETL pipelines**
 - 🏢 Designing **data warehouse** architectures
