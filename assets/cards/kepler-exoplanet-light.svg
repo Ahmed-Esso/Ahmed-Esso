@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 212" width="468" height="212" role="img" aria-label="NASA Kepler Exoplanet Mining">
+  <rect x="1" y="1" width="466" height="210" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="1.4"/>
+  <!-- Top Accent Stripe -->
+  <rect x="20" y="1" width="76" height="3.5" rx="1.5" fill="#F7D047"/>
+
+  <!-- Category Tag -->
+  <circle cx="25" cy="27" r="3" fill="#F7D047"/>
+  <text x="35" y="30.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#52525B">DATA MINING · LIVE</text>
+
+  <!-- Title & Two-Line Architecture Summary (Strictly Clear of x=364 Icon Box) -->
+  <text x="20" y="57" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.8" font-weight="800" letter-spacing="-0.35" fill="#141416">NASA Kepler Exoplanet Mining</text>
+  <text x="20" y="78" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="500" fill="#52525B">Automated Kaggle KOI pipeline comparing</text>
+  <text x="20" y="95" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="500" fill="#52525B">4 classifiers, K-Means &amp; rule mining</text>
+
+  <!-- Domain Animated Micro-Graphic -->
+  
+    <g transform="translate(364, 18)">
+      <rect x="0" y="0" width="86" height="76" rx="8" fill="#FAF9F5" stroke="#18181B" stroke-width="1"/>
+      <circle cx="43" cy="31" r="16" fill="#F7D047"/>
+      <circle cx="43" cy="31" r="6.5" fill="#FAF9F5" stroke="#141416" stroke-width="1">
+        <animate attributeName="cx" values="18;43;68;18" dur="4.2s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M10 60 H28 Q43 70 58 60 H76" fill="none" stroke="#0284C7" stroke-width="1.8"/>
+    </g>
+
+  <!-- Verified Metric Highlight Strip -->
+  <rect x="20" y="114" width="430" height="36" rx="6" fill="#FAF9F5" stroke="#18181B" stroke-width="1"/>
+  <rect x="20" y="114" width="4" height="36" rx="2" fill="#F7D047"/>
+  <text x="34" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.8" font-weight="700" fill="#925E00">88.59% Accuracy · 0.937 ROC-AUC</text>
+
+  <!-- Stack Pills & Clickable Affordance -->
+  <g>
+    <rect x="20" y="170" width="93" height="22" rx="4.5" fill="#F2EFE6" stroke="#D4CFC0" stroke-width="0.9"/><text x="66.4" y="184.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.2" font-weight="600" fill="#18181B">Scikit-learn</text><rect x="119" y="170" width="61" height="22" rx="4.5" fill="#F2EFE6" stroke="#D4CFC0" stroke-width="0.9"/><text x="149.2" y="184.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.2" font-weight="600" fill="#18181B">mlxtend</text><rect x="186" y="170" width="67" height="22" rx="4.5" fill="#F2EFE6" stroke="#D4CFC0" stroke-width="0.9"/><text x="219.2" y="184.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.2" font-weight="600" fill="#18181B">NetworkX</text><rect x="259" y="170" width="54" height="22" rx="4.5" fill="#F2EFE6" stroke="#D4CFC0" stroke-width="0.9"/><text x="286.0" y="184.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.2" font-weight="600" fill="#18181B">Plotly</text><rect x="319" y="170" width="74" height="22" rx="4.5" fill="#F2EFE6" stroke="#D4CFC0" stroke-width="0.9"/><text x="356.0" y="184.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.2" font-weight="600" fill="#18181B">Streamlit</text>
+  </g>
+  <text x="448" y="185" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#52525B">&#8599;</text>
+</svg>

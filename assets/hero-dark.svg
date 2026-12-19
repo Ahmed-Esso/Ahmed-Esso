@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 308" width="960" height="308" role="img" aria-label="Ahmed Essam — Data Engineer Control Room">
+  <style>
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.82); }
+    }
+    @keyframes flowDash {
+      from { stroke-dashoffset: 36; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes scanSweep {
+      0% { transform: translateX(-180px); opacity: 0; }
+      15% { opacity: 0.55; }
+      85% { opacity: 0.55; }
+      100% { transform: translateX(460px); opacity: 0; }
+    }
+    @keyframes roleCycle1 {
+      0%, 22% { opacity: 1; transform: translateY(0px); }
+      26%, 96% { opacity: 0; transform: translateY(-5px); }
+      100% { opacity: 1; transform: translateY(0px); }
+    }
+    @keyframes roleCycle2 {
+      0%, 24% { opacity: 0; transform: translateY(5px); }
+      28%, 48% { opacity: 1; transform: translateY(0px); }
+      52%, 100% { opacity: 0; transform: translateY(-5px); }
+    }
+    @keyframes roleCycle3 {
+      0%, 50% { opacity: 0; transform: translateY(5px); }
+      54%, 74% { opacity: 1; transform: translateY(0px); }
+      78%, 100% { opacity: 0; transform: translateY(-5px); }
+    }
+    @keyframes roleCycle4 {
+      0%, 76% { opacity: 0; transform: translateY(5px); }
+      80%, 96% { opacity: 1; transform: translateY(0px); }
+      100% { opacity: 0; transform: translateY(-5px); }
+    }
+    @keyframes nodeGlow {
+      0%, 100% { stroke-opacity: 0.72; }
+      50% { stroke-opacity: 1; }
+    }
+    .live-dot { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.1s ease-in-out infinite; }
+    .dash-flow { stroke-dasharray: 6 6; animation: flowDash 1.4s linear infinite; }
+    .dash-flow-slow { stroke-dasharray: 5 7; animation: flowDash 2.2s linear infinite; }
+    .role-1 { animation: roleCycle1 12s ease-in-out infinite; }
+    .role-2 { animation: roleCycle2 12s ease-in-out infinite; }
+    .role-3 { animation: roleCycle3 12s ease-in-out infinite; }
+    .role-4 { animation: roleCycle4 12s ease-in-out infinite; }
+    .scan-line { animation: scanSweep 5.5s ease-in-out infinite; }
+    .gold-pulse { animation: nodeGlow 2.8s ease-in-out infinite; }
+  </style>
+
+  <defs>
+    <clipPath id="hero-clip-dark">
+      <rect x="2" y="2" width="956" height="304" rx="13"/>
+    </clipPath>
+    <clipPath id="dag-clip-dark">
+      <rect x="498" y="56" width="434" height="226" rx="9"/>
+    </clipPath>
+    <path id="p-src1-dark" d="M604 98 C632 98, 632 138, 662 138"/>
+    <path id="p-src2-dark" d="M604 150 C632 150, 632 154, 662 154"/>
+    <path id="p-src3-dark" d="M604 202 C632 202, 632 170, 662 170"/>
+    <path id="p-src4-dark" d="M604 250 C636 250, 636 184, 662 184"/>
+    <path id="p-mid1-dark" d="M746 160 L798 122"/>
+    <path id="p-mid2-dark" d="M746 168 L798 168"/>
+    <path id="p-mid3-dark" d="M746 176 L798 218"/>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="958" height="306" rx="14" fill="#0B0F14" stroke="#243040" stroke-width="1.6"/>
+  <path d="M52 16 V292 M88 16 V292 M124 16 V292 M160 16 V292 M196 16 V292 M232 16 V292 M268 16 V292 M304 16 V292 M340 16 V292 M376 16 V292 M412 16 V292 M448 16 V292 M484 16 V292 M520 16 V292 M556 16 V292 M592 16 V292 M628 16 V292 M664 16 V292 M700 16 V292 M736 16 V292 M772 16 V292 M808 16 V292 M844 16 V292 M880 16 V292 M916 16 V292 M16 52 H944 M16 88 H944 M16 124 H944 M16 160 H944 M16 196 H944 M16 232 H944 M16 268 H944" stroke="#243040" stroke-width="0.65" opacity="0.32" fill="none" clip-path="url(#hero-clip-dark)"/>
+
+  <!-- Top Telemetry Header Strip -->
+  <rect x="1" y="1" width="958" height="36" rx="14" fill="#121821" stroke="#243040" stroke-width="1.2"/>
+  <rect x="1" y="22" width="958" height="15" fill="#121821"/>
+  <line x1="1" y1="37" x2="959" y2="37" stroke="#243040" stroke-width="1.2"/>
+  <rect x="34" y="1" width="96" height="3.5" rx="1.5" fill="#F7D047"/>
+
+  <!-- Live status indicator -->
+  <circle cx="34" cy="19" r="4.5" fill="#34D399" class="live-dot"/>
+  <text x="48" y="22.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.5" fill="#CBD5E1">SYSTEM ONLINE · CAIRO, EGYPT</text>
+  <text x="926" y="22.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="1.2" fill="#F7D047">DATA ENGINEERING · CLOUD · ML · BI // 2026</text>
+
+  <!-- LEFT IDENTITY COLUMN -->
+  <rect x="34" y="64" width="136" height="22" rx="4" fill="#F7D047" stroke="#334155" stroke-width="0.8"/>
+  <text x="102" y="78.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="800" letter-spacing="1.5" fill="#141416">DATA ENGINEER</text>
+
+  <text x="34" y="140" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1.6" fill="#F8FAFC">AHMED ESSAM</text>
+
+  <!-- Kinetic Rotating Focus Readout (inline opacity fallback keeps static render clean!) -->
+  <rect x="34" y="158" width="436" height="34" rx="6" fill="#121821" stroke="#243040" stroke-width="1.2"/>
+  <text x="48" y="179" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#F7D047">&gt;</text>
+  <text x="64" y="179" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.2" font-weight="600" fill="#F8FAFC" opacity="1" class="role-1">Medallion Lakehouses · Databricks, PySpark &amp; Delta</text>
+  <text x="64" y="179" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.2" font-weight="600" fill="#F8FAFC" opacity="0" class="role-2">Cloud Backends &amp; CI/CD · FastAPI, Azure SQL, Docker</text>
+  <text x="64" y="179" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.2" font-weight="600" fill="#F8FAFC" opacity="0" class="role-3">Data Warehousing · Snowflake, SQL Server &amp; DuckDB</text>
+  <text x="64" y="179" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.2" font-weight="600" fill="#F8FAFC" opacity="0" class="role-4">Applied ML, AI Agents &amp; BI · PyTorch, n8n, Power BI</text>
+
+  <!-- Concise Credibility Line -->
+  <text x="34" y="220" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#CBD5E1">Business Intelligence @ Helwan National Univ. (GPA 3.93/4.0)</text>
+  <text x="34" y="241" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#8B9CB0">Ex-Data Warehouse Intern @ Agricultural Bank of Egypt · DEPI · NTI</text>
+
+  <!-- Verified Signal Pills -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.8" font-weight="700">
+    <rect x="34" y="258" width="122" height="24" rx="5" fill="#18212E" stroke="#2B394D" stroke-width="1"/>
+    <text x="95" y="273.5" text-anchor="middle" fill="#E2E8F0">14 PUBLIC REPOS</text>
+
+    <rect x="164" y="258" width="144" height="24" rx="5" fill="#18212E" stroke="#2B394D" stroke-width="1"/>
+    <text x="236" y="273.5" text-anchor="middle" fill="#34D399">6 LIVE DEPLOYMENTS</text>
+
+    <rect x="316" y="258" width="128" height="24" rx="5" fill="#18212E" stroke="#2B394D" stroke-width="1"/>
+    <text x="380" y="273.5" text-anchor="middle" fill="#F7D047">0 SILENT DROPS</text>
+  </g>
+
+  <!-- RIGHT LIVE ANIMATED PIPELINE TOPOLOGY -->
+  <rect x="498" y="56" width="434" height="226" rx="10" fill="#121821" stroke="#243040" stroke-width="1.35"/>
+
+  <!-- Subtle sweeping ochre scanner line inside topology box (no gradient fill artifacts) -->
+  <g clip-path="url(#dag-clip-dark)">
+    <g opacity="0">
+      <rect x="498" y="56" width="38" height="226" fill="#F7D047" opacity="0.07"/>
+      <line x1="536" y1="56" x2="536" y2="282" stroke="#F7D047" stroke-width="1.5" opacity="0.55"/>
+      <animateTransform attributeName="transform" type="translate" values="-44,0;440,0" dur="5.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.88;1" dur="5.2s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <text x="514" y="75" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#8B9CB0">LIVE PIPELINE TOPOLOGY // MULTI-DOMAIN</text>
+  <circle cx="914" cy="72" r="3.2" fill="#F7D047" class="live-dot"/>
+
+  <!-- Conduits (Animated dashed paths) -->
+  <g fill="none" stroke-width="1.5">
+    <use href="#p-src1-dark" stroke="#2B3A4E" class="dash-flow"/>
+    <use href="#p-src2-dark" stroke="#2B3A4E" class="dash-flow-slow"/>
+    <use href="#p-src3-dark" stroke="#2B3A4E" class="dash-flow"/>
+    <use href="#p-src4-dark" stroke="#2B3A4E" class="dash-flow-slow"/>
+    <use href="#p-mid1-dark" stroke="#F7D047" class="dash-flow"/>
+    <use href="#p-mid2-dark" stroke="#34D399" class="dash-flow-slow"/>
+    <use href="#p-mid3-dark" stroke="#38BDF8" class="dash-flow"/>
+  </g>
+
+  <!-- Traveling Glowing Data Packets (SMIL animateMotion with clean opacity envelope so 0,0 is never shown) -->
+  <circle r="3.3" fill="#F7D047" opacity="0">
+    <animateMotion dur="2.6s" repeatCount="indefinite" begin="0s"><mpath href="#p-src1-dark"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="2.6s" repeatCount="indefinite" begin="0s"/>
+  </circle>
+  <circle r="3.3" fill="#38BDF8" opacity="0">
+    <animateMotion dur="3.1s" repeatCount="indefinite" begin="0.7s"><mpath href="#p-src2-dark"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="3.1s" repeatCount="indefinite" begin="0.7s"/>
+  </circle>
+  <circle r="3.3" fill="#34D399" opacity="0">
+    <animateMotion dur="2.8s" repeatCount="indefinite" begin="1.3s"><mpath href="#p-src3-dark"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="2.8s" repeatCount="indefinite" begin="1.3s"/>
+  </circle>
+  <circle r="3.3" fill="#A78BFA" opacity="0">
+    <animateMotion dur="3.3s" repeatCount="indefinite" begin="0.4s"><mpath href="#p-src4-dark"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="3.3s" repeatCount="indefinite" begin="0.4s"/>
+  </circle>
+  <circle r="3.5" fill="#F7D047" opacity="0">
+    <animateMotion dur="2.0s" repeatCount="indefinite" begin="0.2s"><mpath href="#p-mid1-dark"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="2.0s" repeatCount="indefinite" begin="0.2s"/>
+  </circle>
+  <circle r="3.5" fill="#34D399" opacity="0">
+    <animateMotion dur="2.3s" repeatCount="indefinite" begin="0.9s"><mpath href="#p-mid2-dark"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="2.3s" repeatCount="indefinite" begin="0.9s"/>
+  </circle>
+  <circle r="3.5" fill="#38BDF8" opacity="0">
+    <animateMotion dur="2.1s" repeatCount="indefinite" begin="1.5s"><mpath href="#p-mid3-dark"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="2.1s" repeatCount="indefinite" begin="1.5s"/>
+  </circle>
+
+  <!-- Source Nodes (Left of DAG) -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600">
+    <rect x="514" y="84" width="90" height="28" rx="5" fill="#0B0F14" stroke="#243040" stroke-width="1.1"/>
+    <circle cx="525" cy="98" r="2.6" fill="#F7D047"/>
+    <text x="534" y="101" fill="#F8FAFC">openFDA/WHO</text>
+
+    <rect x="514" y="136" width="90" height="28" rx="5" fill="#0B0F14" stroke="#243040" stroke-width="1.1"/>
+    <circle cx="525" cy="150" r="2.6" fill="#38BDF8"/>
+    <text x="534" y="153" fill="#F8FAFC">NASA MERRA</text>
+
+    <rect x="514" y="188" width="90" height="28" rx="5" fill="#0B0F14" stroke="#243040" stroke-width="1.1"/>
+    <circle cx="525" cy="202" r="2.6" fill="#34D399"/>
+    <text x="534" y="205" fill="#F8FAFC">251K Scrape</text>
+
+    <rect x="514" y="236" width="90" height="28" rx="5" fill="#0B0F14" stroke="#243040" stroke-width="1.1"/>
+    <circle cx="525" cy="250" r="2.6" fill="#A78BFA"/>
+    <text x="534" y="253" fill="#F8FAFC">Clinical/ML</text>
+  </g>
+
+  <!-- Central Lakehouse Engine Core -->
+  <rect x="662" y="118" width="84" height="98" rx="8" fill="#2A230D" stroke="#F7D047" stroke-width="1.8" class="gold-pulse"/>
+  <text x="704" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="800" letter-spacing="0.8" fill="#F7D047">ENGINE</text>
+  <line x1="674" y1="147" x2="734" y2="147" stroke="#F7D047" stroke-width="0.9" opacity="0.5"/>
+  <text x="704" y="163" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#F8FAFC">PySpark</text>
+  <text x="704" y="177" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#F8FAFC">Delta · SQL</text>
+  <text x="704" y="191" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#F8FAFC">Airflow</text>
+  <text x="704" y="205" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" font-weight="700" fill="#34D399">DQ 98.5%</text>
+
+  <!-- Serving Destination Nodes (Right of DAG) -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="700">
+    <rect x="798" y="100" width="118" height="40" rx="6" fill="#0B0F14" stroke="#243040" stroke-width="1.1"/>
+    <text x="810" y="117" fill="#F7D047">GOLD MARTS</text>
+    <text x="810" y="130" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.8" font-weight="500" fill="#8B9CB0">Snowflake · DuckDB</text>
+
+    <rect x="798" y="148" width="118" height="40" rx="6" fill="#0B0F14" stroke="#243040" stroke-width="1.1"/>
+    <text x="810" y="165" fill="#34D399">APIS &amp; AGENTS</text>
+    <text x="810" y="178" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.8" font-weight="500" fill="#8B9CB0">FastAPI · RAG · n8n</text>
+
+    <rect x="798" y="196" width="118" height="40" rx="6" fill="#0B0F14" stroke="#243040" stroke-width="1.1"/>
+    <text x="810" y="213" fill="#38BDF8">BI &amp; DEEP ML</text>
+    <text x="810" y="226" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.8" font-weight="500" fill="#8B9CB0">Power BI · PyTorch</text>
+  </g>
+</svg>

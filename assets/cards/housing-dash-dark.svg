@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 212" width="468" height="212" role="img" aria-label="Housing Price Multi-Page Dash">
+  <rect x="1" y="1" width="466" height="210" rx="12" fill="#121821" stroke="#243040" stroke-width="1.4"/>
+  <!-- Top Accent Stripe -->
+  <rect x="20" y="1" width="76" height="3.5" rx="1.5" fill="#38BDF8"/>
+
+  <!-- Category Tag -->
+  <circle cx="25" cy="27" r="3" fill="#38BDF8"/>
+  <text x="35" y="30.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#8B9CB0">INTERACTIVE DASHBOARD</text>
+
+  <!-- Title & Two-Line Architecture Summary (Strictly Clear of x=364 Icon Box) -->
+  <text x="20" y="57" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.8" font-weight="800" letter-spacing="-0.35" fill="#F8FAFC">Housing Price Multi-Page Dash</text>
+  <text x="20" y="78" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="500" fill="#8B9CB0">Multi-page Dash &amp; Bootstrap real-estate</text>
+  <text x="20" y="95" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="500" fill="#8B9CB0">explorer for structural price drivers</text>
+
+  <!-- Domain Animated Micro-Graphic -->
+  
+    <g transform="translate(364, 18)">
+      <rect x="0" y="0" width="86" height="76" rx="8" fill="#0B0F14" stroke="#243040" stroke-width="1"/>
+      <rect x="14" y="44" width="16" height="20" rx="2" fill="#171F2B" stroke="#334155" stroke-width="1"/>
+      <rect x="35" y="32" width="16" height="32" rx="2" fill="#F7D047" stroke="#334155" stroke-width="1">
+        <animate attributeName="y" values="32;27;32" dur="3s" repeatCount="indefinite"/>
+        <animate attributeName="height" values="32;37;32" dur="3s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="56" y="19" width="16" height="45" rx="2" fill="#38BDF8" opacity="0.88" stroke="#334155" stroke-width="1"/>
+    </g>
+
+  <!-- Verified Metric Highlight Strip -->
+  <rect x="20" y="114" width="430" height="36" rx="6" fill="#0B0F14" stroke="#243040" stroke-width="1"/>
+  <rect x="20" y="114" width="4" height="36" rx="2" fill="#38BDF8"/>
+  <text x="34" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.8" font-weight="700" fill="#38BDF8">Zoning, Basement &amp; Feature Correlations</text>
+
+  <!-- Stack Pills & Clickable Affordance -->
+  <g>
+    <rect x="20" y="170" width="54" height="22" rx="4.5" fill="#18212E" stroke="#2B394D" stroke-width="0.9"/><text x="47.2" y="184.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.2" font-weight="600" fill="#E2E8F0">Python</text><rect x="80" y="170" width="46" height="22" rx="4.5" fill="#18212E" stroke="#2B394D" stroke-width="0.9"/><text x="103.4" y="184.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.2" font-weight="600" fill="#E2E8F0">Dash</text><rect x="132" y="170" width="54" height="22" rx="4.5" fill="#18212E" stroke="#2B394D" stroke-width="0.9"/><text x="159.6" y="184.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.2" font-weight="600" fill="#E2E8F0">Plotly</text><rect x="193" y="170" width="54" height="22" rx="4.5" fill="#18212E" stroke="#2B394D" stroke-width="0.9"/><text x="220.0" y="184.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.2" font-weight="600" fill="#E2E8F0">Pandas</text><rect x="253" y="170" width="48" height="22" rx="4.5" fill="#18212E" stroke="#2B394D" stroke-width="0.9"/><text x="277.2" y="184.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.2" font-weight="600" fill="#E2E8F0">NumPy</text>
+  </g>
+  <text x="448" y="185" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#8B9CB0">&#8599;</text>
+</svg>
