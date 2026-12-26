@@ -3,120 +3,115 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-      <img src="./assets/hero-dark.svg" alt="Ahmed Essam — Data Engineer Control Room" width="100%" />
+      <img src="./assets/hero-dark.svg" alt="Ahmed Essam - Data Engineer" width="100%" />
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://ahmedessam-data.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/btn-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/ui/btn-portfolio-light.svg" /><img src="./assets/ui/btn-portfolio-dark.svg" alt="Portfolio" width="23.8%" /></picture></a>&nbsp;<a href="https://ahmedessam-data.vercel.app/Ahmed_Essam_Data_Engineer_Resume_2026.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/btn-resume-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/ui/btn-resume-light.svg" /><img src="./assets/ui/btn-resume-dark.svg" alt="Resume PDF" width="23.8%" /></picture></a>&nbsp;<a href="https://linkedin.com/in/-ahmed-essam-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/btn-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/ui/btn-linkedin-light.svg" /><img src="./assets/ui/btn-linkedin-dark.svg" alt="LinkedIn" width="23.8%" /></picture></a>&nbsp;<a href="mailto:ahmed.essam1406@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/btn-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/ui/btn-email-light.svg" /><img src="./assets/ui/btn-email-dark.svg" alt="Email Ahmed Essam" width="23.8%" /></picture></a>
+  <a href="https://ahmedessam-data.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/btn-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/ui/btn-portfolio-light.svg" /><img src="./assets/ui/btn-portfolio-dark.svg" alt="Portfolio" width="24.9%" /></picture></a><a href="https://ahmedessam-data.vercel.app/Ahmed_Essam_Data_Engineer_Resume_2026.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/btn-resume-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/ui/btn-resume-light.svg" /><img src="./assets/ui/btn-resume-dark.svg" alt="Resume PDF" width="24.9%" /></picture></a><a href="https://linkedin.com/in/-ahmed-essam-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/btn-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/ui/btn-linkedin-light.svg" /><img src="./assets/ui/btn-linkedin-dark.svg" alt="LinkedIn" width="24.9%" /></picture></a><a href="mailto:ahmed.essam1406@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/btn-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/ui/btn-email-light.svg" /><img src="./assets/ui/btn-email-dark.svg" alt="Email Ahmed Essam" width="24.9%" /></picture></a>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg" />
-    <img src="./assets/metrics-dark.svg" alt="Verified Engineering Metrics" width="100%" />
-  </picture>
-</p>
+## Shipped Systems
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Ahmed-Esso/thelook-ecommerce-analytics">
+        <img src="./assets/gallery/thelook-exec.png" alt="TheLook E-Commerce Medallion Data Warehouse and Power BI Report" width="100%" />
+      </a>
+      <br /><br />
+      <strong><a href="https://github.com/Ahmed-Esso/thelook-ecommerce-analytics">TheLook E-Commerce Medallion DW</a></strong>
+      <br />
+      SQL Server Bronze/Silver/Gold warehouse over <strong>3.36M+ raw rows</strong> modeled into a 4-fact / 6-dimension Galaxy Schema powering 24 DAX measures (<code>$10.83M</code> gross revenue, <code>681.8K</code> web sessions).
+      <br /><br />
+      <code>SQL Server</code> <code>T-SQL</code> <code>Power BI</code> <code>DAX</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/youthifyleads/life-link">
+        <img src="./assets/gallery/lifelink-portal.png" alt="Life-Link Blood Bank Clinical Portal" width="100%" />
+      </a>
+      <br /><br />
+      <strong><a href="https://github.com/youthifyleads/life-link">Life-Link Blood Bank Platform</a></strong> · <a href="https://black-water-080f8ef10.5.azurestaticapps.net">Live Portal ↗</a>
+      <br />
+      <strong>#1 contributor (105/194 commits)</strong>. Built the 24-table Azure SQL schema, migrations <code>011</code>–<code>013</code>, 15+ FastAPI routers, Paymob webhooks, <strong>118 pytest tests</strong>, and Docker/Azure CI/CD.
+      <br /><br />
+      <code>FastAPI</code> <code>Azure SQL</code> <code>SQLAlchemy</code> <code>Docker</code> <code>CI/CD</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Ahmed-Esso/pharma-supply-chain-intelligence">
+        <img src="./assets/gallery/pharma-overview.png" alt="Pharma Supply Chain Intelligence Lakehouse Dashboard" width="100%" />
+      </a>
+      <br /><br />
+      <strong><a href="https://github.com/Ahmed-Esso/pharma-supply-chain-intelligence">Pharma Supply Chain Lakehouse &amp; RAG</a></strong>
+      <br />
+      Databricks Serverless Medallion lakehouse + Airflow DAGs over openFDA &amp; WHO EML with zero-silent-drop quarantine (<strong>98.5% Silver DQ</strong>) and citation-grounded Hybrid RAG (<strong>12/12 eval</strong>).
+      <br /><br />
+      <code>Databricks</code> <code>PySpark</code> <code>Delta</code> <code>Airflow</code> <code>DuckDB</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Ahmed-Esso/airbnb-analytics">
+        <img src="./assets/gallery/airbnb-location.png" alt="Airbnb 251K EU Pricing Analytics Dashboard" width="100%" />
+      </a>
+      <br /><br />
+      <strong><a href="https://github.com/Ahmed-Esso/airbnb-analytics">Airbnb 251K EU Pricing Pipeline</a></strong> · <a href="https://airbnb-analytics.streamlit.app/">Live App ↗</a>
+      <br />
+      Playwright scraper across 10 European cities into an 849-line T-SQL Star Schema (<strong>251,011 listings</strong>), R ANOVA/MANOVA modeling, 4-page Power BI report, and live CatBoost price predictor.
+      <br /><br />
+      <code>Playwright</code> <code>SQL Server</code> <code>R</code> <code>Power BI</code> <code>CatBoost</code>
+    </td>
+  </tr>
+</table>
+
+## More Featured Systems
+
+| System | Engineering Scope | Stack |
+| :--- | :--- | :--- |
+| **[NASA Weather Pipeline](https://github.com/Ahmed-Esso/WillItRain-Youthify)** · [Live ↗](https://willitrain-youthify.streamlit.app/) | NASA Space Apps 2025 Team Lead. Dagster Cloud pipeline ingesting NASA MERRA-2 atmospheric grids into Snowflake + 6 Random Forest models (**R² = 0.9835** storm intensity). | `Dagster` `Snowflake` `MERRA-2` `Scikit-learn` |
+| **[N8N WhatsApp Agent](https://github.com/Ahmed-Esso/N8N-Customer-Service)** (4★) | Top-starred repo: 4 production n8n workflows handling Egyptian Arabic voice, image, and text support via Gemini, LangChain memory, Google Sheets orders, and Calendar scheduling. | `n8n` `Gemini` `LangChain` `Evolution API` |
+
+<details>
+<summary><strong>More verified repositories (6 projects: Deep Learning, Data Mining, BI &amp; R)</strong></summary>
 
 <br />
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-projects-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-projects-light.svg" />
-    <img src="./assets/divider-projects-dark.svg" alt="01 Project Systems Gallery" width="100%" />
-  </picture>
-</p>
+| Repository | Stack | Scope &amp; Outcomes |
+| :--- | :--- | :--- |
+| **[DeepLense-GSoC-2026](https://github.com/Ahmed-Esso/DeepLense-GSoC-2026)** | `PyTorch` `ResNet-18` `CUDA` | Gravitational lensing substructure classifier (11.18M params) reaching **0.9951 / 0.9921 ROC-AUC** across 18,189 samples. |
+| **[Kepler-Exoplanet](https://github.com/Ahmed-Esso/Kepler-Exoplanet)** · [Live ↗](https://kepler-exoplanet-analysis.streamlit.app/) | `Scikit-learn` `mlxtend` `Streamlit` | Automated Kaggle KOI pipeline with K-Means, rule mining, and 4 classifiers (**88.59% accuracy**, **0.937 ROC-AUC**). |
+| **[Sales-Analysis-Project](https://github.com/Ahmed-Esso/Sales-Analysis-Project)** | `Power BI` `DAX` `Power Query` | Collectible vehicle sales BI covering **$10.03M revenue**, 2,823 orders across 19 countries, and **92.7% fill rate**. |
+| **[E-commerce-Analytics-Dashboard](https://github.com/Ahmed-Esso/E-commerce-Analytics-Dashboard)** · [Live ↗](https://ahmed-esso-e-commerce-analytics-dashboard.streamlit.app) | `Python` `Pandas` `Plotly` `Streamlit` | **15,000+ records** analyzed for CLV, retention, and channel ROI (**5.03% conversion rate**) in a live 3-tab KPI app. |
+| **[Heart-Disease-Prediction-Analysis](https://github.com/Ahmed-Esso/Heart-Disease-Prediction-Analysis)** · [Live ↗](https://heart-disease-prediction-analysis.onrender.com/) | `Scikit-learn` `Streamlit` `Render` | Benchmarked KNN (**91.8%**), SVM (**90.2%**), RF, and LogReg on UCI Cleveland data with a live web app. |
+| **[R &amp; Financial Suite](https://github.com/Ahmed-Esso/Lung-Cancer-Analysis-R)** · [Finance](https://github.com/Ahmed-Esso/Financial-Customer-Analysis) · [Climate R](https://github.com/Mayar-hany-2005/Multivariate-Climate-Modeling-R) | `R` `tidyverse` `XGBoost` `Pandas` | 8-model clinical classification in R, 19.9MB credit-card transaction EDA, and **A+** multivariate climate capstone. |
 
-<p align="center">
-  <a href="https://github.com/Ahmed-Esso/pharma-supply-chain-intelligence"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/pharma-lakehouse-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/pharma-lakehouse-light.svg" /><img src="./assets/cards/pharma-lakehouse-dark.svg" alt="Pharma Supply Chain Lakehouse" width="48.6%" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/youthifyleads/life-link"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/life-link-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/life-link-light.svg" /><img src="./assets/cards/life-link-dark.svg" alt="Life-Link Blood Bank Platform" width="48.6%" /></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Ahmed-Esso/airbnb-analytics"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/airbnb-analytics-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/airbnb-analytics-light.svg" /><img src="./assets/cards/airbnb-analytics-dark.svg" alt="Airbnb Pricing ETL and Warehouse" width="48.6%" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/Ahmed-Esso/WillItRain-Youthify"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/nasa-weather-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/nasa-weather-light.svg" /><img src="./assets/cards/nasa-weather-dark.svg" alt="NASA Weather Cloud Pipeline" width="48.6%" /></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Ahmed-Esso/N8N-Customer-Service"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/n8n-agent-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/n8n-agent-light.svg" /><img src="./assets/cards/n8n-agent-dark.svg" alt="N8N Multimodal WhatsApp Agent" width="48.6%" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/Ahmed-Esso/DeepLense-GSoC-2026"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/deeplense-gsoc-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/deeplense-gsoc-light.svg" /><img src="./assets/cards/deeplense-gsoc-dark.svg" alt="DeepLense Gravitational Lensing" width="48.6%" /></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Ahmed-Esso/Kepler-Exoplanet"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/kepler-exoplanet-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/kepler-exoplanet-light.svg" /><img src="./assets/cards/kepler-exoplanet-dark.svg" alt="NASA Kepler Exoplanet Mining" width="48.6%" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/Ahmed-Esso/Sales-Analysis-Project"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/sales-bi-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/sales-bi-light.svg" /><img src="./assets/cards/sales-bi-dark.svg" alt="Collectible Vehicle Sales BI" width="48.6%" /></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Ahmed-Esso/E-commerce-Analytics-Dashboard"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/ecommerce-clv-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/ecommerce-clv-light.svg" /><img src="./assets/cards/ecommerce-clv-dark.svg" alt="E-Commerce CLV and Retention" width="48.6%" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/Ahmed-Esso/Heart-Disease-Prediction-Analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/heart-disease-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/heart-disease-light.svg" /><img src="./assets/cards/heart-disease-dark.svg" alt="Heart Disease ML Predictor" width="48.6%" /></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Ahmed-Esso/Housing-price-Project"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/housing-dash-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/housing-dash-light.svg" /><img src="./assets/cards/housing-dash-dark.svg" alt="Housing Price Multi-Page Dash" width="48.6%" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/Ahmed-Esso/Lung-Cancer-Analysis-R"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/r-financial-analytics-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/r-financial-analytics-light.svg" /><img src="./assets/cards/r-financial-analytics-dark.svg" alt="R Clinical and Financial Suite" width="48.6%" /></picture></a>
-</p>
-
-<p align="center">
-  <sub>
-    <strong>Live Apps:</strong>
-    <a href="https://black-water-080f8ef10.5.azurestaticapps.net">Life-Link</a> ·
-    <a href="https://airbnb-analytics.streamlit.app/">Airbnb</a> ·
-    <a href="https://willitrain-youthify.streamlit.app/">NASA Weather</a> ·
-    <a href="https://kepler-exoplanet-analysis.streamlit.app/">Kepler</a> ·
-    <a href="https://ahmed-esso-e-commerce-analytics-dashboard.streamlit.app">E-Commerce</a> ·
-    <a href="https://heart-disease-prediction-analysis.onrender.com/">Heart Disease</a>
-    &nbsp;|&nbsp;
-    <strong>R &amp; Finance Suite:</strong>
-    <a href="https://github.com/Ahmed-Esso/Lung-Cancer-Analysis-R">Lung Cancer R</a> ·
-    <a href="https://github.com/Ahmed-Esso/Financial-Customer-Analysis">Financial Txns</a> ·
-    <a href="https://github.com/Mayar-hany-2005/Multivariate-Climate-Modeling-R">Climate R (A+)</a>
-  </sub>
-</p>
+</details>
 
 <br />
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-stack-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-stack-light.svg" />
-    <img src="./assets/divider-stack-dark.svg" alt="02 Verified Architecture Stack" width="100%" />
-  </picture>
-</p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
-    <img src="./assets/stack-dark.svg" alt="Verified Architecture Stack" width="100%" />
+    <img src="./assets/stack-dark.svg" alt="Production Stack Matrix" width="100%" />
   </picture>
 </p>
 
-<br />
+## Experience & Certifications
+
+- **Data Warehouse Intern, Agricultural Bank of Egypt** *(Aug 2025 – Sep 2025)*: Built PL/SQL stored procedures, Oracle APEX modules, Power BI reporting over 50K+ transactions, and SAS transformation documentation.
+- **Machine Learning Trainee, NTI** *(Jun 2025 – Jul 2025)*: Built Python and Scikit-learn ingestion, feature engineering, and evaluation pipelines across 20+ datasets (85–92% accuracy).
+- **Data Analytics Trainee, DEPI** *(Oct 2024 – May 2025)*: Automated Pandas validation, statistical analysis, and weekly Power BI reporting, finishing with the Pharma Lakehouse capstone.
+
+**Certifications:**
+[Google Advanced Data Analytics](https://www.coursera.org/account/accomplishments/specialization/P3MQ02JWPAGP) (2025) ·
+[Microsoft × Sprints AI &amp; ML](https://sprints.ai/en-eg/journeys/learning/1320/90114096/view-certificate) (2025) ·
+[NVIDIA Deep Learning](https://learn.nvidia.com/certificates?id=ZWUikCjET0Ou35Rer3X08A) (2025) ·
+[SAS Data Literacy Essentials](https://www.credly.com/badges/8a6cef10-ba0e-4d8f-9eac-5f3835869b36/linked_in_profile) (2024)
+
+---
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-career-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-career-light.svg" />
-    <img src="./assets/divider-career-dark.svg" alt="03 Trajectory and Credentials" width="100%" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/timeline-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/timeline-light.svg" />
-    <img src="./assets/timeline-dark.svg" alt="Experience and Academic Trajectory" width="100%" />
-  </picture>
-</p>
-
-<p align="center">
-  <a href="https://www.coursera.org/account/accomplishments/specialization/P3MQ02JWPAGP"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/cert-google-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/ui/cert-google-light.svg" /><img src="./assets/ui/cert-google-dark.svg" alt="Google Advanced Data Analytics" width="23.8%" /></picture></a>&nbsp;<a href="https://sprints.ai/en-eg/journeys/learning/1320/90114096/view-certificate"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/cert-ms-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/ui/cert-ms-light.svg" /><img src="./assets/ui/cert-ms-dark.svg" alt="Microsoft and Sprints AI and ML" width="23.8%" /></picture></a>&nbsp;<a href="https://learn.nvidia.com/certificates?id=ZWUikCjET0Ou35Rer3X08A"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/cert-nvidia-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/ui/cert-nvidia-light.svg" /><img src="./assets/ui/cert-nvidia-dark.svg" alt="NVIDIA Deep Learning" width="23.8%" /></picture></a>&nbsp;<a href="https://www.credly.com/badges/8a6cef10-ba0e-4d8f-9eac-5f3835869b36/linked_in_profile"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ui/cert-sas-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/ui/cert-sas-light.svg" /><img src="./assets/ui/cert-sas-dark.svg" alt="SAS Data Literacy Essentials" width="23.8%" /></picture></a>
-</p>
-
-<br />
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-    <img src="./assets/footer-dark.svg" alt="Ahmed Essam — Open to Data Engineering, Analytics and ML Roles" width="100%" />
-  </picture>
+  <sub>Cairo, Egypt · Open to Data Engineering, Analytics Engineering &amp; BI roles · <a href="https://cal.com/ahmed-essam/meeting">Book a Call ↗</a></sub>
 </p>
