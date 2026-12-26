@@ -32,7 +32,7 @@
         <img src="./assets/gallery/lifelink-portal.png" alt="Life-Link Blood Bank Clinical Portal" width="100%" />
       </a>
       <br /><br />
-      <strong><a href="https://github.com/youthifyleads/life-link">Life-Link Blood Bank Platform</a></strong> · <a href="https://black-water-080f8ef10.5.azurestaticapps.net">Live Portal ↗</a>
+      <strong><a href="https://github.com/youthifyleads/life-link">Life-Link Blood Bank Platform</a></strong> · <a href="https://black-water-080f8ef10.5.azurestaticapps.net">Live Portal ↗</a> · <a href="https://drive.google.com/file/d/18LLFDG-s8f5ynrg_Av1o9coCX8yeYnWV/view">Demo Video ↗</a>
       <br />
       <strong>#1 contributor (105/194 commits)</strong>. Built the 24-table Azure SQL schema, migrations <code>011</code>–<code>013</code>, 15+ FastAPI routers, Paymob webhooks, <strong>118 pytest tests</strong>, and Docker/Azure CI/CD.
       <br /><br />
